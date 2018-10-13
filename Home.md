@@ -9,3 +9,6 @@ js不要用arr[id]
 
 
 
+[Vue如何让异步数据先请求完, 在渲染页面](https://segmentfault.com/q/1010000010376165)
+> 在created的時候發送請求 
+
