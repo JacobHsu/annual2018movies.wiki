@@ -11,3 +11,4 @@ Welcome to the annual2018movies wiki!
 
 
 axios的基本使用 [发送并发请求](http://coderlt.coding.me/2017/03/21/axios-api-md/)  
+[JavaScript (ES6) Syntax](https://ithelp.ithome.com.tw/articles/10191712) 大集合  
