@@ -12,4 +12,5 @@ Welcome to the annual2018movies wiki!
 
 axios的基本使用 [发送并发请求](http://coderlt.coding.me/2017/03/21/axios-api-md/)  
 > axios.all([]) 返回的结果是一个数组，使用 axios.spread 可将数组 [res1,res2] 展开为 res1, res2
+
 [JavaScript (ES6) Syntax](https://ithelp.ithome.com.tw/articles/10191712) 大集合  
